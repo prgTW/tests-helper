@@ -56,7 +56,7 @@ jobs:
           cache: true
 
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Pinned: unpinned, the action resolves the newest golangci-lint, so an upstream
           # release turns every open PR red without a code change. Bump deliberately.
